@@ -2,7 +2,7 @@ import { whyBulgariaReasons } from '@/lib/data';
 
 export function WhyBulgaria() {
   return (
-    <section id="why-bulgaria" className="w-full bg-secondary pt-12 md:pt-16 lg:pt-20">
+    <section id="why-bulgaria" className="w-full bg-secondary py-6 md:py-8 lg:py-10">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-3">
@@ -19,7 +19,7 @@ export function WhyBulgaria() {
             </p>
           </div>
         </div>
-        <div className="mx-auto mt-12 grid max-w-4xl gap-10">
+        <div className="mx-auto mt-6 grid max-w-4xl gap-5">
           {whyBulgariaReasons.map((reason) => (
             <div key={reason.title} className="flex items-start gap-6">
               <div className="flex h-12 w-12 flex-shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground">

@@ -68,8 +68,8 @@ export function Eligibility() {
   }
 
   return (
-    <section id="eligibility" className="w-full py-12 md:py-24 lg:py-32 bg-background">
-      <div className="container grid gap-12 px-4 md:px-6">
+    <section id="eligibility" className="w-full py-6 md:py-8 lg:py-10 bg-background">
+      <div className="container grid gap-6 px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-3">
             <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">Check Your Eligibility</h2>

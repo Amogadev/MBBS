@@ -8,7 +8,7 @@ import { faqs } from '@/lib/data';
 
 export function Faq() {
   return (
-    <section id="faq" className="w-full py-12 md:py-24 lg:py-32 bg-background">
+    <section id="faq" className="w-full py-6 md:py-8 lg:py-10 bg-background">
       <div className="container mx-auto max-w-3xl px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
@@ -18,7 +18,7 @@ export function Faq() {
             </p>
           </div>
         </div>
-        <div className="mt-12">
+        <div className="mt-6">
           <Accordion type="single" collapsible className="w-full">
             {faqs.map((faq, index) => (
               <AccordionItem key={index} value={`item-${index}`}>

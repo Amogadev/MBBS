@@ -10,7 +10,7 @@ export function Hero() {
   return (
     <section className="w-full">
       <div className="container mx-auto">
-        <div className="grid min-h-[70vh] grid-cols-1 items-center gap-12 py-12 md:grid-cols-2 md:py-24">
+        <div className="grid min-h-[70vh] grid-cols-1 items-center gap-12 py-6 md:grid-cols-2 md:py-12">
           <div className="relative h-full min-h-[400px] w-full overflow-hidden rounded-2xl shadow-2xl">
             {heroImage && (
               <Image

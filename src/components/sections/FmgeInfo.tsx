@@ -11,7 +11,7 @@ import { FileText, CheckCircle, AlertTriangle } from 'lucide-react';
 
 export function FmgeInfo() {
   return (
-    <section id="fmge" className="w-full py-12 md:py-24 lg:py-32 bg-secondary">
+    <section id="fmge" className="w-full py-6 md:py-8 lg:py-10 bg-secondary">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
@@ -25,7 +25,7 @@ export function FmgeInfo() {
             </p>
           </div>
         </div>
-        <div className="mx-auto mt-12 max-w-4xl space-y-8">
+        <div className="mx-auto mt-6 max-w-4xl space-y-8">
           <Card>
             <CardHeader>
               <CardTitle className="flex items-center gap-3">
@@ -73,8 +73,7 @@ export function FmgeInfo() {
                   program.
                 </li>
               </ul>
-            </CardContent>
-          </Card>
+            </CardContent>          </Card>
           <Card className="border-accent bg-accent/10">
             <CardHeader>
               <CardTitle className="flex items-center gap-3 text-accent-foreground">

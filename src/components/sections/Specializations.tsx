@@ -7,7 +7,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 
 export function Specializations() {
   return (
-    <section id="specializations" className="w-full pb-12 md:pb-24 lg:pb-32 bg-background">
+    <section id="specializations" className="w-full py-6 md:py-8 lg:py-10 bg-background">
       <div className="container px-4 md:px-6">
         <div className="mx-auto max-w-3xl text-center">
             <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">Post-MBBS Pathways</h2>
@@ -16,7 +16,7 @@ export function Specializations() {
             </p>
         </div>
 
-        <div className="mx-auto mt-12 max-w-4xl">
+        <div className="mx-auto mt-6 max-w-4xl">
             <Tabs defaultValue="specializations" className="w-full">
                 <TabsList className="grid w-full grid-cols-2 bg-secondary text-secondary-foreground">
                     <TabsTrigger value="specializations">Specialization Options</TabsTrigger>

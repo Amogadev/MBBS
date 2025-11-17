@@ -58,7 +58,7 @@ export function CostCalculator() {
   }
 
   return (
-    <section id="cost-calculator" className="w-full py-12 md:py-24 lg:py-32 bg-secondary">
+    <section id="cost-calculator" className="w-full py-6 md:py-8 lg:py-10 bg-secondary">
       <div className="container px-4 md:px-6">
         <div className="mx-auto max-w-3xl text-center">
             <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">Cost of Living Calculator</h2>
@@ -66,7 +66,7 @@ export function CostCalculator() {
             Estimate your total expenses for studying MBBS in Bulgaria. Adjust the sliders to match your budget and lifestyle for a personalized cost breakdown.
             </p>
         </div>
-        <div className="mx-auto mt-12 grid max-w-xl gap-8 lg:gap-12">
+        <div className="mx-auto mt-6 grid max-w-xl gap-8 lg:gap-6">
             <Card>
                 <CardHeader>
                     <CardTitle>Estimate Your Expenses</CardTitle>

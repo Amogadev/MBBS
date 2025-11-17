@@ -4,6 +4,7 @@ import { universities } from '@/lib/data';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
+import { ArrowRight } from 'lucide-react';
 
 export function UniversityList() {
   return (
@@ -21,30 +22,32 @@ export function UniversityList() {
           {universities.map((uni) => {
             const image = PlaceHolderImages.find((img) => img.id === uni.id);
             return (
-              <Card key={uni.id} className="group flex flex-col overflow-hidden rounded-xl shadow-lg transition-all duration-300 hover:shadow-2xl hover:-translate-y-2">
-                <CardHeader className="relative p-0">
-                  {image && (
+              <Card key={uni.id} className="group flex flex-col overflow-hidden rounded-xl bg-card shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
+                {image && (
                     <div className="relative h-56 w-full overflow-hidden">
                       <Image
                         src={image.imageUrl}
                         alt={image.description}
                         fill
-                        className="object-cover transition-transform duration-500 group-hover:scale-110"
+                        className="object-cover transition-transform duration-500 group-hover:scale-105"
                         data-ai-hint={image.imageHint}
                       />
-                       <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent" />
                     </div>
-                  )}
-                   <div className="absolute bottom-0 p-6">
-                      <CardTitle className="font-headline text-2xl text-white">{uni.name}</CardTitle>
-                   </div>
+                )}
+                <CardHeader>
+                   <CardTitle className="font-headline text-xl text-foreground">{uni.name}</CardTitle>
                 </CardHeader>
-                <CardContent className="flex flex-1 flex-col justify-between p-6">
-                  <CardDescription className="mb-4 text-base">{uni.description}</CardDescription>
-                  <div className="mt-auto flex items-center justify-between border-t pt-4">
-                    <p className="text-lg font-semibold text-primary">{uni.fee}</p>
-                    <Button asChild variant="link">
-                        <Link href="#">Learn More</Link>
+                <CardContent className="flex flex-1 flex-col justify-between p-6 pt-0">
+                  <div>
+                    <CardDescription className="mb-4 text-base">{uni.description}</CardDescription>
+                  </div>
+                  <div className="mt-4 flex items-center justify-between">
+                    <div>
+                      <p className="text-sm text-muted-foreground">Annual Fee</p>
+                      <p className="text-lg font-semibold text-primary">{uni.fee}</p>
+                    </div>
+                    <Button asChild variant="ghost" className="text-primary hover:text-primary/80">
+                        <Link href="#">Learn More <ArrowRight className="ml-2 h-4 w-4" /></Link>
                     </Button>
                   </div>
                 </CardContent>

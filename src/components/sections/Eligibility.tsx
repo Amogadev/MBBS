@@ -124,7 +124,7 @@ export function Eligibility() {
                       <FormItem>
                         <FormLabel>Average score in Biology & Chemistry (%)</FormLabel>
                         <FormControl>
-                          <Input type="number" placeholder="e.g., 75" {...field} />
+                          <Input type="number" placeholder="e.g., 75" {...field} className="text-center" />
                         </FormControl>
                         <FormMessage />
                       </FormItem>

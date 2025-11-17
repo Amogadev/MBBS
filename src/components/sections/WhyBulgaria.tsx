@@ -7,22 +7,26 @@ export function WhyBulgaria() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
-            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Why Bulgaria?</div>
+            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm font-semibold text-primary">Why Bulgaria?</div>
             <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">An Unbeatable Destination for Medical Studies</h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
               Bulgaria offers a unique combination of high-quality education, affordability, and a rich cultural experience, making it an ideal choice for aspiring doctors.
             </p>
           </div>
         </div>
-        <div className="mx-auto grid max-w-5xl items-stretch gap-6 py-12 sm:grid-cols-2 md:gap-8 lg:grid-cols-4">
+        <div className="mx-auto grid max-w-5xl grid-cols-1 gap-6 py-12 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 lg:gap-8">
           {whyBulgariaReasons.map((reason) => (
-            <div key={reason.title} className="group relative flex flex-col justify-start rounded-xl p-6 transition-all duration-300 hover:bg-secondary/50">
-                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
-                  <reason.icon className="h-6 w-6" />
+            <Card key={reason.title} className="flex flex-col items-center text-center transition-all hover:shadow-lg hover:-translate-y-1">
+              <CardHeader>
+                <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 text-primary">
+                  <reason.icon className="h-8 w-8" />
                 </div>
-                <h3 className="font-headline text-xl font-bold">{reason.title}</h3>
-                <p className="mt-2 text-muted-foreground">{reason.description}</p>
-            </div>
+              </CardHeader>
+              <CardContent className="flex-1">
+                <CardTitle className="font-headline text-lg">{reason.title}</CardTitle>
+                <CardDescription className="mt-2 text-sm">{reason.description}</CardDescription>
+              </CardContent>
+            </Card>
           ))}
         </div>
       </div>

@@ -21,7 +21,12 @@ export function UniversityList() {
         <div className="mx-auto grid gap-8 py-6 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
           {universities.map((uni) => {
             const image = PlaceHolderImages.find((img) => img.id === uni.id);
-            const imageUrl = uni.id === 'plovdiv-medical-university' ? '/mbbs%20p.png' : image?.imageUrl;
+            let imageUrl = image?.imageUrl;
+            if (uni.id === 'plovdiv-medical-university') {
+              imageUrl = '/mbbs%20p.png';
+            } else if (uni.id === 'sofia-medical-university') {
+              imageUrl = '/mbss%202.png';
+            }
             
             return (
               <Card key={uni.id} className="group flex flex-col overflow-hidden rounded-2xl shadow-md transition-all duration-300 hover:shadow-2xl hover:-translate-y-2">

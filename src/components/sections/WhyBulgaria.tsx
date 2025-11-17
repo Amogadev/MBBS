@@ -1,4 +1,4 @@
-import { Card, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
+import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
 import { whyBulgariaReasons } from '@/lib/data';
 
 export function WhyBulgaria() {
@@ -14,17 +14,15 @@ export function WhyBulgaria() {
             </p>
           </div>
         </div>
-        <div className="mx-auto grid max-w-5xl items-start gap-6 py-12 sm:grid-cols-2 md:gap-12 lg:max-w-none lg:grid-cols-4">
+        <div className="mx-auto grid max-w-5xl items-stretch gap-6 py-12 sm:grid-cols-2 md:gap-8 lg:grid-cols-4">
           {whyBulgariaReasons.map((reason) => (
-            <Card key={reason.title} className="h-full transform transition-transform duration-300 hover:-translate-y-2 hover:shadow-xl">
-              <CardHeader className="flex flex-col items-center text-center">
-                <div className="mb-4 rounded-full bg-primary/10 p-4 text-primary">
-                  <reason.icon className="h-8 w-8" />
+            <div key={reason.title} className="group relative flex flex-col justify-start rounded-xl p-6 transition-all duration-300 hover:bg-secondary/50">
+                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
+                  <reason.icon className="h-6 w-6" />
                 </div>
-                <CardTitle className="font-headline text-xl">{reason.title}</CardTitle>
-                <CardDescription>{reason.description}</CardDescription>
-              </CardHeader>
-            </Card>
+                <h3 className="font-headline text-xl font-bold">{reason.title}</h3>
+                <p className="mt-2 text-muted-foreground">{reason.description}</p>
+            </div>
           ))}
         </div>
       </div>

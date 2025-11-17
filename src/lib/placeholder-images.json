@@ -8,32 +8,32 @@
     },
     {
       "id": "plovdiv-medical-university",
-      "description": "A grand, classical-style university building, representing Plovdiv Medical University.",
-      "imageUrl": "https://images.unsplash.com/photo-1588894985693-55346c40854c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxoaXN0b3JpYyUyMHVuaXZlcnNpdHl8ZW58MHx8fHwxNzY0MjE2NTIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "historic university"
+      "description": "The classical and impressive main building of Plovdiv Medical University.",
+      "imageUrl": "https://images.unsplash.com/photo-1562774053-62575e9054a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fDE3MjE2NzM2ODZ8&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "grand university"
     },
     {
       "id": "sofia-medical-university",
-      "description": "A large, stately university building, representing Sofia Medical University.",
-      "imageUrl": "https://images.unsplash.com/photo-1562774053-62575e9054a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjbGFzc2ljJTIwdW5pdmVyc2l0eXxlbnwwfHx8fDE3NjM0MzA5ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "classic university"
+      "description": "The stately and historic main building of Sofia Medical University.",
+      "imageUrl": "https://images.unsplash.com/photo-1588894985693-55346c40854c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fDE3MjE2NzM4Mjh8&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "historic university"
     },
     {
       "id": "varna-medical-university",
-      "description": "A modern, glass-fronted university building, reflecting the high-tech nature of Medical University of Varna.",
-      "imageUrl": "https://images.unsplash.com/photo-1507034589631-9433cc6bc453?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjB1bml2ZXJzaXR5fGVufDB8fHx8MTc2NDIxNjU0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "A modern and sleek university building, representing the high-tech campus of Medical University of Varna.",
+      "imageUrl": "https://images.unsplash.com/photo-1507034589631-9433cc6bc453?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fDE3MjE2NzM4Njd8&ixlib=rb-4.0.3&q=80&w=1080",
       "imageHint": "modern university"
     },
     {
       "id": "pleven-medical-university",
-      "description": "A bustling university campus courtyard, representing the community at Pleven Medical University.",
-      "imageUrl": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx1bml2ZXJzaXR5JTIwY2FtcHVzfGVufDB8fHx8MTc2MzM1Nzg4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "A view of the vibrant and welcoming campus of Medical University of Pleven.",
+      "imageUrl": "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fDE3MjE2NzM5MDV8&ixlib=rb-4.0.3&q=80&w=1080",
       "imageHint": "university campus"
     },
     {
       "id": "trakia-university",
-      "description": "A welcoming entrance to a university campus, representing Trakia University.",
-      "imageUrl": "https://images.unsplash.com/photo-1607525719269-952323f4c657?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx1bml2ZXJzaXR5JTIwZW50cmFuY2V8ZW58MHx8fHwxNzYzMzU3ODgyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "description": "A beautiful and inviting entryway to the campus of Trakia University.",
+      "imageUrl": "https://images.unsplash.com/photo-1607525719269-952323f4c657?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fDE3MjE2NzM5MzN8&ixlib=rb-4.0.3&q=80&w=1080",
       "imageHint": "university entrance"
     }
   ]

@@ -1,12 +1,12 @@
-import { GraduationCap, Briefcase, HeartPulse, ShieldCheck, Euro, BrainCircuit, Microscope, BookOpen, Users, Building, School } from "lucide-react";
+import { GraduationCap, Briefcase, HeartPulse, ShieldCheck, Euro, Microscope, BookOpen, Users, Building, School, Info, Calculator, MessageSquare } from "lucide-react";
 
 export const navLinks = [
-  { href: "#why-bulgaria", label: "Why Bulgaria" },
-  { href: "#universities", label: "Universities" },
-  { href: "#eligibility", label: "Eligibility" },
-  { href: "#cost-calculator", label: "Cost Calculator" },
-  { href: "#specializations", label: "Careers" },
-  { href: "#faq", label: "FAQs" },
+  { href: "#why-bulgaria", label: "Why Bulgaria", icon: Info },
+  { href: "#universities", label: "Universities", icon: School },
+  { href: "#eligibility", label: "Eligibility", icon: ShieldCheck },
+  { href: "#cost-calculator", label: "Cost Calculator", icon: Calculator },
+  { href: "#specializations", label: "Careers", icon: Briefcase },
+  { href: "#faq", label: "FAQs", icon: MessageSquare },
 ];
 
 export const whyBulgariaReasons = [

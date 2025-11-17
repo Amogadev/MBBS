@@ -25,8 +25,9 @@ export function Header() {
             <Link
               key={link.href}
               href={link.href}
-              className="transition-colors hover:text-primary"
+              className="flex items-center gap-2 transition-colors hover:text-primary"
             >
+              <link.icon className="h-4 w-4" />
               {link.label}
             </Link>
           ))}
@@ -54,6 +55,7 @@ export function Header() {
                 className="flex items-center text-lg font-medium transition-colors hover:text-primary"
                 onClick={() => setIsOpen(false)}
               >
+                <link.icon className="h-5 w-5 mr-3" />
                 {link.label}
               </Link>
             ))}

@@ -1,4 +1,12 @@
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
+'use client';
+
+import {
+  Card,
+  CardContent,
+  CardHeader,
+  CardTitle,
+  CardDescription,
+} from '@/components/ui/card';
 import { FileText, CheckCircle, AlertTriangle } from 'lucide-react';
 
 export function FmgeInfo() {
@@ -7,48 +15,88 @@ export function FmgeInfo() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
-            <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">Practicing in India After MBBS in Bulgaria</h2>
+            <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">
+              Practicing in India After MBBS in Bulgaria
+            </h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed">
-              For Indian students wishing to practice medicine in India, understanding the Foreign Medical Graduate Examination (FMGE) is crucial.
+              For Indian students wishing to practice medicine in India,
+              understanding the Foreign Medical Graduate Examination (FMGE) is
+              crucial.
             </p>
           </div>
         </div>
-        <div className="mx-auto grid max-w-4xl items-start gap-8 py-12 md:grid-cols-2">
-          <Card className="h-full">
+        <div className="mx-auto mt-12 max-w-4xl space-y-8">
+          <Card>
             <CardHeader>
-              <CardTitle className="flex items-center gap-2 font-headline"><FileText className="text-primary"/> What is FMGE?</CardTitle>
+              <CardTitle className="flex items-center gap-3">
+                <FileText className="h-8 w-8 text-primary" />
+                <span className="font-headline text-2xl">What is FMGE?</span>
+              </CardTitle>
             </CardHeader>
             <CardContent>
-              <p>
-                First offered in 2002 by the National Board of Examination (NBE), the FMGE is a mandatory screening test for Indian citizens with medical degrees from foreign universities who wish to practice medicine in India. Passing this exam is a prerequisite for registering with any State Medical Council (SMC).
+              <p className="text-base text-muted-foreground">
+                First offered in 2002 by the National Board of Examination
+                (NBE), the FMGE is a mandatory screening test for Indian
+                citizens with medical degrees from foreign universities who wish
+                to practice medicine in India. Passing this exam is a
+                prerequisite for registering with any State Medical Council
+                (SMC).
               </p>
             </CardContent>
           </Card>
-          <Card className="h-full">
+          <Card>
             <CardHeader>
-              <CardTitle className="flex items-center gap-2 font-headline"><CheckCircle className="text-primary"/> Eligibility Criteria</CardTitle>
+              <CardTitle className="flex items-center gap-3">
+                <CheckCircle className="h-8 w-8 text-primary" />
+                <span className="font-headline text-2xl">
+                  Eligibility Criteria
+                </span>
+              </CardTitle>
             </CardHeader>
-            <CardContent className="space-y-3">
-              <p>To be eligible to take the FMGE and subsequently practice in India, candidates must:</p>
-              <ul className="list-disc space-y-2 pl-5">
-                <li>Register with a State Medical Council (SMC) after completing their medical degree.</li>
-                <li>Pass the FMGE administered by the NBE to be eligible for SMC registration.</li>
-                <li>Possess an Eligibility Certificate (EC) issued by the Medical Council of India (MCI) before enrolling in a foreign medical program.</li>
+            <CardContent className="space-y-4">
+              <p className="text-base text-muted-foreground">
+                To be eligible to take the FMGE and subsequently practice in
+                India, candidates must:
+              </p>
+              <ul className="list-disc space-y-3 pl-5 text-muted-foreground">
+                <li>
+                  Register with a State Medical Council (SMC) after completing
+                  their medical degree.
+                </li>
+                <li>
+                  Pass the FMGE administered by the NBE to be eligible for SMC
+                  registration.
+                </li>
+                <li>
+                  Possess an Eligibility Certificate (EC) issued by the Medical
+                  Council of India (MCI) before enrolling in a foreign medical
+                  program.
+                </li>
               </ul>
             </CardContent>
           </Card>
-        </div>
-        <div className="mx-auto max-w-4xl">
-            <Card className="bg-blue-50 dark:bg-primary/10 border-primary/50">
-                <CardHeader>
-                    <CardTitle className="flex items-center gap-2 text-primary font-headline"><AlertTriangle/> Important Note on Eligibility Certificate (EC)</CardTitle>
-                </CardHeader>
-                <CardContent className="text-primary/90 dark:text-foreground">
-                <p>
-                    The Eligibility Certificate (EC) is a critical document provided by the MCI. It is granted only if an applicant meets the criteria outlined in the Medical Council of India Regulation on Graduate Medical Education, 1997. Compliance with these regulations is mandatory. Failure to obtain this certificate <span className="font-bold">before</span> starting your foreign medical studies will render you ineligible for the FMGE.
-                </p>
-                </CardContent>
-            </Card>
+          <Card className="border-accent bg-accent/10">
+            <CardHeader>
+              <CardTitle className="flex items-center gap-3 text-accent-foreground">
+                <AlertTriangle className="h-8 w-8" />
+                <span className="font-headline text-2xl">
+                  Important Note on Eligibility Certificate (EC)
+                </span>
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <p className="text-base text-accent-foreground/90">
+                The Eligibility Certificate (EC) is a critical document
+                provided by the MCI. It is granted only if an applicant meets
+                the criteria outlined in the Medical Council of India
+                Regulation on Graduate Medical Education, 1997. Compliance with
+                these regulations is mandatory. Failure to obtain this
+                certificate{' '}
+                <span className="font-bold">before</span> starting your
+                foreign medical studies will render you ineligible for the FMGE.
+              </p>
+            </CardContent>
+          </Card>
         </div>
       </div>
     </section>

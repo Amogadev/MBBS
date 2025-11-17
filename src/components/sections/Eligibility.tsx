@@ -99,7 +99,7 @@ export function Eligibility() {
 
                     <FormItem>
                       <FormLabel>I have studied and passed:</FormLabel>
-                      <div className="mt-2 grid grid-cols-2 gap-4">
+                      <div className="flex items-center justify-center gap-8 pt-2">
                         <FormField control={form.control} name="subjects.biology" render={({ field }) => (
                           <FormItem className="flex flex-row items-start space-x-3 space-y-0">
                             <FormControl>
@@ -213,5 +213,3 @@ export function Eligibility() {
     </section>
   );
 }
-
-    

@@ -18,7 +18,7 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/com
 import { Slider } from '@/components/ui/slider';
 import { getCostEstimation } from '@/app/actions';
 import type { CostEstimationOutput } from '@/ai/flows/cost-estimation-tool';
-import { Loader2, Wand2 } from 'lucide-react';
+import { Loader2 } from 'lucide-react';
 import { Skeleton } from '../ui/skeleton';
 
 const formSchema = z.object({
@@ -61,11 +61,7 @@ export function CostCalculator() {
     <section id="cost-calculator" className="w-full py-12 md:py-24 lg:py-32 bg-secondary">
       <div className="container px-4 md:px-6">
         <div className="mx-auto max-w-3xl text-center">
-            <div className="inline-block rounded-lg bg-primary/10 px-3 py-1 text-sm text-primary">
-                <Wand2 className="inline-block w-4 h-4 mr-1" />
-                AI Powered
-            </div>
-            <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl mt-2">Cost of Living Calculator</h2>
+            <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">Cost of Living Calculator</h2>
             <p className="mt-4 text-muted-foreground md:text-xl">
             Estimate your total expenses for studying MBBS in Bulgaria. Adjust the sliders to match your budget and lifestyle for a personalized cost breakdown.
             </p>

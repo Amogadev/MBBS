@@ -69,115 +69,117 @@ export function Eligibility() {
 
   return (
     <section id="eligibility" className="w-full py-12 md:py-24 lg:py-32 bg-background">
-      <div className="container grid gap-12 px-4 md:px-6 lg:grid-cols-2 lg:gap-24">
-        <div className="flex flex-col justify-center space-y-4">
-          <div className="space-y-2">
+      <div className="container grid gap-12 px-4 md:px-6">
+        <div className="flex flex-col items-center justify-center space-y-4 text-center">
+          <div className="space-y-3">
             <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">Check Your Eligibility</h2>
-            <p className="max-w-[600px] text-muted-foreground md:text-xl">
+            <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl">
               Use our interactive tool to see if you meet the criteria for Bulgarian medical universities. Fill out the form to get an instant assessment.
             </p>
           </div>
-          <Card>
-            <CardHeader>
-              <CardTitle>Eligibility Checker</CardTitle>
-              <CardDescription>All fields are required for an accurate check.</CardDescription>
-            </CardHeader>
-            <CardContent>
-              <Form {...form}>
-                <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
-                  <FormField control={form.control} name="schoolCompleted" render={({ field }) => (
-                    <FormItem className="flex flex-row items-start space-x-3 space-y-0 rounded-md border p-4 shadow-sm">
-                      <FormControl>
-                        <Checkbox checked={field.value} onCheckedChange={field.onChange} />
-                      </FormControl>
-                      <div className="space-y-1 leading-none">
-                        <FormLabel>I have completed my high/secondary school education (12 years).</FormLabel>
-                      </div>
-                    </FormItem>
-                  )} />
-
-                  <FormItem>
-                    <FormLabel>I have studied and passed:</FormLabel>
-                    <div className="mt-2 grid grid-cols-2 gap-4">
-                      <FormField control={form.control} name="subjects.biology" render={({ field }) => (
-                        <FormItem className="flex flex-row items-start space-x-3 space-y-0">
-                          <FormControl>
-                            <Checkbox checked={field.value} onCheckedChange={field.onChange} />
-                          </FormControl>
-                          <FormLabel>Biology</FormLabel>
-                        </FormItem>
-                      )} />
-                      <FormField control={form.control} name="subjects.chemistry" render={({ field }) => (
-                        <FormItem className="flex flex-row items-start space-x-3 space-y-0">
-                          <FormControl>
-                            <Checkbox checked={field.value} onCheckedChange={field.onChange} />
-                          </FormControl>
-                          <FormLabel>Chemistry</FormLabel>
-                        </FormItem>
-                      )} />
-                    </div>
-                     <FormMessage>{form.formState.errors.subjects && "Both Biology and Chemistry are required."}</FormMessage>
-                  </FormItem>
-
-                  <FormField control={form.control} name="averageScore" render={({ field }) => (
-                    <FormItem>
-                      <FormLabel>Average score in Biology & Chemistry (%)</FormLabel>
-                      <FormControl>
-                        <Input type="number" placeholder="e.g., 75" {...field} />
-                      </FormControl>
-                      <FormMessage />
-                    </FormItem>
-                  )} />
-                  
-                  <FormField control={form.control} name="englishProficiency" render={({ field }) => (
-                    <FormItem>
-                      <FormLabel>English Proficiency</FormLabel>
-                      <Select onValueChange={field.onChange} defaultValue={field.value}>
+          <div className="w-full max-w-2xl">
+            <Card>
+              <CardHeader>
+                <CardTitle>Eligibility Checker</CardTitle>
+                <CardDescription>All fields are required for an accurate check.</CardDescription>
+              </CardHeader>
+              <CardContent>
+                <Form {...form}>
+                  <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
+                    <FormField control={form.control} name="schoolCompleted" render={({ field }) => (
+                      <FormItem className="flex flex-row items-start space-x-3 space-y-0 rounded-md border p-4 shadow-sm">
                         <FormControl>
-                          <SelectTrigger>
-                            <SelectValue placeholder="Select your proficiency" />
-                          </SelectTrigger>
+                          <Checkbox checked={field.value} onCheckedChange={field.onChange} />
                         </FormControl>
-                        <SelectContent>
-                          <SelectItem value="native">I am a native English speaker</SelectItem>
-                          <SelectItem value="certificate">I have an English proficiency certificate</SelectItem>
-                          <SelectItem value="test">I will take a diagnostic test at the university</SelectItem>
-                        </SelectContent>
-                      </Select>
-                      <FormMessage />
+                        <div className="space-y-1 leading-none">
+                          <FormLabel>I have completed my high/secondary school education (12 years).</FormLabel>
+                        </div>
+                      </FormItem>
+                    )} />
+
+                    <FormItem>
+                      <FormLabel>I have studied and passed:</FormLabel>
+                      <div className="mt-2 grid grid-cols-2 gap-4">
+                        <FormField control={form.control} name="subjects.biology" render={({ field }) => (
+                          <FormItem className="flex flex-row items-start space-x-3 space-y-0">
+                            <FormControl>
+                              <Checkbox checked={field.value} onCheckedChange={field.onChange} />
+                            </FormControl>
+                            <FormLabel>Biology</FormLabel>
+                          </FormItem>
+                        )} />
+                        <FormField control={form.control} name="subjects.chemistry" render={({ field }) => (
+                          <FormItem className="flex flex-row items-start space-x-3 space-y-0">
+                            <FormControl>
+                              <Checkbox checked={field.value} onCheckedChange={field.onChange} />
+                            </FormControl>
+                            <FormLabel>Chemistry</FormLabel>
+                          </FormItem>
+                        )} />
+                      </div>
+                      <FormMessage>{form.formState.errors.subjects && "Both Biology and Chemistry are required."}</FormMessage>
                     </FormItem>
-                  )} />
 
-                  <Button type="submit">Check Now</Button>
-                </form>
-              </Form>
+                    <FormField control={form.control} name="averageScore" render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>Average score in Biology & Chemistry (%)</FormLabel>
+                        <FormControl>
+                          <Input type="number" placeholder="e.g., 75" {...field} />
+                        </FormControl>
+                        <FormMessage />
+                      </FormItem>
+                    )} />
+                    
+                    <FormField control={form.control} name="englishProficiency" render={({ field }) => (
+                      <FormItem>
+                        <FormLabel>English Proficiency</FormLabel>
+                        <Select onValueChange={field.onChange} defaultValue={field.value}>
+                          <FormControl>
+                            <SelectTrigger>
+                              <SelectValue placeholder="Select your proficiency" />
+                            </SelectTrigger>
+                          </FormControl>
+                          <SelectContent>
+                            <SelectItem value="native">I am a native English speaker</SelectItem>
+                            <SelectItem value="certificate">I have an English proficiency certificate</SelectItem>
+                            <SelectItem value="test">I will take a diagnostic test at the university</SelectItem>
+                          </SelectContent>
+                        </Select>
+                        <FormMessage />
+                      </FormItem>
+                    )} />
 
-              {result && (
-                <div className={`mt-6 rounded-lg p-4 ${result.eligible ? 'bg-green-100 dark:bg-green-900/20' : 'bg-red-100 dark:bg-red-900/20'}`}>
-                  <div className="flex items-center">
-                    {result.eligible ? <Check className="h-6 w-6 text-green-700" /> : <X className="h-6 w-6 text-red-700" />}
-                    <h3 className={`ml-2 font-headline text-lg ${result.eligible ? 'text-green-800 dark:text-green-300' : 'text-red-800 dark:text-red-300'}`}>
-                      {result.eligible ? 'Congratulations! You are likely eligible.' : 'You may not be eligible.'}
-                    </h3>
+                    <Button type="submit" size="lg" className="w-full">Check Now</Button>
+                  </form>
+                </Form>
+
+                {result && (
+                  <div className={`mt-6 rounded-lg p-4 text-left ${result.eligible ? 'bg-green-100 dark:bg-green-900/20' : 'bg-red-100 dark:bg-red-900/20'}`}>
+                    <div className="flex items-center">
+                      {result.eligible ? <Check className="h-6 w-6 text-green-700" /> : <X className="h-6 w-6 text-red-700" />}
+                      <h3 className={`ml-2 font-headline text-lg ${result.eligible ? 'text-green-800 dark:text-green-300' : 'text-red-800 dark:text-red-300'}`}>
+                        {result.eligible ? 'Congratulations! You are likely eligible.' : 'You may not be eligible.'}
+                      </h3>
+                    </div>
+                    {!result.eligible && (
+                      <ul className="mt-2 list-disc pl-5 text-red-700 dark:text-red-400">
+                        {result.reasons.map((reason, i) => <li key={i}>{reason}</li>)}
+                      </ul>
+                    )}
+                    <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">This is a preliminary check. Final eligibility is determined by the university.</p>
                   </div>
-                  {!result.eligible && (
-                    <ul className="mt-2 list-disc pl-5 text-red-700 dark:text-red-400">
-                      {result.reasons.map((reason, i) => <li key={i}>{reason}</li>)}
-                    </ul>
-                  )}
-                   <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">This is a preliminary check. Final eligibility is determined by the university.</p>
-                </div>
-              )}
-            </CardContent>
-          </Card>
+                )}
+              </CardContent>
+            </Card>
+          </div>
         </div>
-        <div className="space-y-8">
+        <div className="grid gap-8 md:grid-cols-2">
            <Card className="bg-secondary">
             <CardHeader>
               <CardTitle className="font-headline text-2xl">General Eligibility Criteria</CardTitle>
             </CardHeader>
             <CardContent>
-              <ul className="space-y-3 list-disc list-inside">
+              <ul className="space-y-3 list-disc list-inside text-muted-foreground">
                 <li>Completed 12 years of high/secondary school education.</li>
                 <li>Achieved an average score of at least 62% in Biology and Chemistry.</li>
                 <li>For UK background: Studied Biology and Chemistry, with at least one at A2 level.</li>
@@ -211,3 +213,5 @@ export function Eligibility() {
     </section>
   );
 }
+
+    

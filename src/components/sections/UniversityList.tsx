@@ -22,32 +22,31 @@ export function UniversityList() {
           {universities.map((uni) => {
             const image = PlaceHolderImages.find((img) => img.id === uni.id);
             return (
-              <Card key={uni.id} className="group flex flex-col overflow-hidden rounded-xl bg-card shadow-md transition-all duration-300 hover:shadow-xl hover:-translate-y-1">
-                {image && (
-                    <div className="relative h-56 w-full overflow-hidden">
-                      <Image
-                        src={image.imageUrl}
-                        alt={image.description}
-                        fill
-                        className="object-cover transition-transform duration-500 group-hover:scale-105"
-                        data-ai-hint={image.imageHint}
-                      />
-                    </div>
-                )}
-                <CardHeader>
-                   <CardTitle className="font-headline text-xl text-foreground">{uni.name}</CardTitle>
-                </CardHeader>
-                <CardContent className="flex flex-1 flex-col justify-between p-6 pt-0">
-                  <div>
-                    <CardDescription className="mb-4 text-base">{uni.description}</CardDescription>
+              <Card key={uni.id} className="overflow-hidden rounded-xl shadow-lg transition-transform duration-300 hover:-translate-y-2 hover:shadow-2xl">
+                <div className="relative h-56 w-full">
+                  {image && (
+                    <Image
+                      src={image.imageUrl}
+                      alt={image.description}
+                      fill
+                      className="object-cover"
+                      data-ai-hint={image.imageHint}
+                    />
+                  )}
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
+                  <div className="absolute bottom-0 w-full p-4">
+                    <h3 className="font-headline text-xl font-bold text-white">{uni.name}</h3>
                   </div>
-                  <div className="mt-4 flex items-center justify-between">
+                </div>
+                <CardContent className="space-y-4 p-6">
+                  <p className="text-muted-foreground">{uni.description}</p>
+                  <div className="flex items-center justify-between pt-2">
                     <div>
                       <p className="text-sm text-muted-foreground">Annual Fee</p>
                       <p className="text-lg font-semibold text-primary">{uni.fee}</p>
                     </div>
-                    <Button asChild variant="ghost" className="text-primary hover:text-primary/80">
-                        <Link href="#">Learn More <ArrowRight className="ml-2 h-4 w-4" /></Link>
+                    <Button asChild>
+                      <Link href="#">Learn More <ArrowRight className="ml-2 h-4 w-4" /></Link>
                     </Button>
                   </div>
                 </CardContent>

@@ -49,26 +49,24 @@ export function Eligibility() {
 
   function onSubmit(values: z.infer<typeof formSchema>) {
     const reasons: string[] = [];
-    let eligible = true;
-
+    
     if (!values.schoolCompleted) {
-      eligible = false;
       reasons.push('Secondary/high school education must be completed.');
     }
     if (!values.subjects.biology || !values.subjects.chemistry) {
-      eligible = false;
       reasons.push('Must have studied Biology and Chemistry.');
     }
     if (values.averageScore < 62) {
-      eligible = false;
       reasons.push('Average score in Biology & Chemistry must be at least 62%.');
     }
+
+    const eligible = reasons.length === 0;
 
     setResult({ eligible, reasons });
   }
 
   return (
-    <section id="eligibility" className="w-full py-6 md:py-8 lg:py-10 bg-background">
+    <section id="eligibility" className="w-full py-2 md:py-2 lg:py-2 bg-background">
       <div className="container grid gap-6 px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-3">

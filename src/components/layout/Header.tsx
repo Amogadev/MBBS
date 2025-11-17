@@ -20,14 +20,14 @@ export function Header() {
             </span>
           </Link>
         </div>
-        <nav className="hidden items-center justify-center space-x-6 text-sm font-medium md:flex md:flex-1">
+        <nav className="hidden items-center justify-center space-x-8 text-base font-medium md:flex md:flex-1">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
               className="flex items-center gap-2 transition-colors hover:text-primary"
             >
-              <link.icon className="h-4 w-4" />
+              <link.icon className="h-5 w-5" />
               {link.label}
             </Link>
           ))}

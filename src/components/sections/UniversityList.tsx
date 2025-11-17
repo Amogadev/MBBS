@@ -26,6 +26,8 @@ export function UniversityList() {
               imageUrl = '/mbbs%20p.png';
             } else if (uni.id === 'sofia-medical-university') {
               imageUrl = '/mbss%202.png';
+            } else if (uni.id === 'varna-medical-university') {
+              imageUrl = '/mbss%203.png';
             }
             
             return (

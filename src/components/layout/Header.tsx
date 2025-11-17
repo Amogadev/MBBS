@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { Menu, X, School } from 'lucide-react';
+import { Menu, X, School, Calculator } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { navLinks } from '@/lib/data';
 
@@ -34,7 +34,10 @@ export function Header() {
         </nav>
         <div className="flex flex-1 items-center justify-end space-x-2">
           <Button className="hidden sm:inline-flex" asChild>
-            <Link href="#cost-calculator">Estimate Cost</Link>
+            <Link href="#cost-calculator">
+              <Calculator className="h-4 w-4" />
+              Estimate Cost
+            </Link>
           </Button>
           <button
             className="p-2 md:hidden"

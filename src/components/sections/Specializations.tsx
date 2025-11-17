@@ -18,7 +18,7 @@ export function Specializations() {
 
         <div className="mx-auto mt-12 max-w-4xl">
             <Tabs defaultValue="specializations" className="w-full">
-                <TabsList className="grid w-full grid-cols-2">
+                <TabsList className="grid w-full grid-cols-2 bg-primary/5">
                     <TabsTrigger value="specializations">Specialization Options</TabsTrigger>
                     <TabsTrigger value="careers">Career Opportunities</TabsTrigger>
                 </TabsList>

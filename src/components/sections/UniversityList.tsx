@@ -28,6 +28,8 @@ export function UniversityList() {
               imageUrl = '/mbss%202.png';
             } else if (uni.id === 'varna-medical-university') {
               imageUrl = '/mbss%203.png';
+            } else if (uni.id === 'pleven-medical-university') {
+              imageUrl = '/mbss%204.png';
             }
             
             return (

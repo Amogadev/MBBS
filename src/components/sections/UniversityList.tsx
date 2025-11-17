@@ -8,7 +8,7 @@ import { ArrowRight } from 'lucide-react';
 
 export function UniversityList() {
   return (
-    <section id="universities" className="w-full bg-secondary py-6 md:py-8 lg:py-10">
+    <section id="universities" className="w-full bg-secondary py-2 md:py-2 lg:py-2">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center pt-6 md:pt-8 lg:pt-10">
           <div className="space-y-2">
@@ -21,16 +21,19 @@ export function UniversityList() {
         <div className="mx-auto grid gap-8 py-6 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
           {universities.map((uni) => {
             const image = PlaceHolderImages.find((img) => img.id === uni.id);
+            const imageUrl = uni.id === 'plovdiv-medical-university' ? '/mbbs%20p.png' : image?.imageUrl;
+            
             return (
               <Card key={uni.id} className="group flex flex-col overflow-hidden rounded-2xl shadow-md transition-all duration-300 hover:shadow-2xl hover:-translate-y-2">
                 <div className="relative h-56 w-full">
-                  {image && (
+                  {imageUrl && (
                     <Image
-                      src={image.imageUrl}
-                      alt={image.description}
-                      fill
-                      className="object-cover transition-transform duration-300 group-hover:scale-105"
-                      data-ai-hint={image.imageHint}
+                      src={imageUrl}
+                      alt={image?.description || uni.name}
+                      width={600}
+                      height={400}
+                      className="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105"
+                      data-ai-hint={image?.imageHint}
                     />
                   )}
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent" />

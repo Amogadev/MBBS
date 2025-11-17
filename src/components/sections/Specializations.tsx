@@ -1,50 +1,66 @@
-import { Card, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
+'use client';
+
+import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
 import { specializations, jobOpportunities } from '@/lib/data';
 import { Badge } from '@/components/ui/badge';
-import { ArrowRight } from 'lucide-react';
+import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 
 export function Specializations() {
   return (
     <section id="specializations" className="w-full py-12 md:py-24 lg:py-32 bg-background">
       <div className="container px-4 md:px-6">
-        <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
-          <div>
-            <div className="space-y-2">
-              <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">Post-MBBS Pathways</h2>
-              <p className="text-muted-foreground md:text-xl/relaxed">
+        <div className="mx-auto max-w-3xl text-center">
+            <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-4xl">Post-MBBS Pathways</h2>
+            <p className="mt-4 text-muted-foreground md:text-xl/relaxed">
                 After completing your MBBS, a world of opportunities opens up. You can pursue further specialization or step into a variety of professional roles.
-              </p>
-            </div>
-            <div className="mt-8">
-              <h3 className="font-headline text-2xl font-semibold">Specialization Options</h3>
-              <div className="mt-4 flex flex-wrap gap-2">
-                {specializations.map((spec) => (
-                  <Badge key={spec.name} variant="secondary" className="text-base px-4 py-2">
-                    {spec.name}
-                  </Badge>
-                ))}
-              </div>
-            </div>
-          </div>
-          <div className="space-y-6">
-            <h3 className="font-headline text-2xl font-semibold">Career Opportunities</h3>
-            <div className="grid gap-4">
-              {jobOpportunities.map((job) => (
-                <Card key={job.title} className="group transition-all hover:bg-secondary hover:shadow-md">
-                  <CardHeader className="flex flex-row items-center justify-between gap-4">
-                    <div className="flex items-center gap-4">
-                      <job.icon className="h-8 w-8 text-primary" />
-                      <div>
-                        <CardTitle className="font-headline text-xl">{job.title}</CardTitle>
-                        <CardDescription>{job.description}</CardDescription>
-                      </div>
+            </p>
+        </div>
+
+        <div className="mx-auto mt-12 max-w-4xl">
+            <Tabs defaultValue="specializations" className="w-full">
+                <TabsList className="grid w-full grid-cols-2">
+                    <TabsTrigger value="specializations">Specialization Options</TabsTrigger>
+                    <TabsTrigger value="careers">Career Opportunities</TabsTrigger>
+                </TabsList>
+                <TabsContent value="specializations" className="mt-6">
+                    <Card>
+                        <CardHeader>
+                            <CardTitle className="font-headline">Postgraduate Specializations</CardTitle>
+                            <CardDescription>
+                                Focus on a specific area of medicine by pursuing postgraduate training.
+                            </CardDescription>
+                        </CardHeader>
+                        <CardContent>
+                            <div className="flex flex-wrap gap-3">
+                                {specializations.map((spec) => (
+                                <Badge key={spec.name} variant="secondary" className="text-base px-4 py-2 rounded-lg">
+                                    {spec.name}
+                                </Badge>
+                                ))}
+                            </div>
+                        </CardContent>
+                    </Card>
+                </TabsContent>
+                <TabsContent value="careers" className="mt-6">
+                   <div className="grid gap-6 md:grid-cols-2">
+                        {jobOpportunities.map((job) => (
+                            <Card key={job.title} className="flex flex-col">
+                                <CardHeader>
+                                    <div className="flex items-center gap-4">
+                                        <div className="bg-primary/10 p-3 rounded-full">
+                                            <job.icon className="h-6 w-6 text-primary" />
+                                        </div>
+                                        <CardTitle className="font-headline text-xl">{job.title}</CardTitle>
+                                    </div>
+                                </CardHeader>
+                                <CardContent>
+                                    <CardDescription>{job.description}</CardDescription>
+                                </CardContent>
+                            </Card>
+                        ))}
                     </div>
-                    <ArrowRight className="h-5 w-5 text-muted-foreground opacity-0 transition-all group-hover:translate-x-1 group-hover:opacity-100" />
-                  </CardHeader>
-                </Card>
-              ))}
-            </div>
-          </div>
+                </TabsContent>
+            </Tabs>
         </div>
       </div>
     </section>

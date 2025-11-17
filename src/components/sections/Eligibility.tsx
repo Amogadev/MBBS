@@ -164,7 +164,8 @@ export function Eligibility() {
                         {result.reasons.map((reason, i) => <li key={i}>{reason}</li>)}
                       </ul>
                     )}
-                    <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">This is a preliminary check. Final eligibility is determined by the university.</p>
+                    {!result.eligible && <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">This is a preliminary check. Final eligibility is determined by the university.</p>}
+                     {result.eligible && <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">This is a preliminary check. Final eligibility is determined by the university.</p>}
                   </div>
                 )}
               </CardContent>

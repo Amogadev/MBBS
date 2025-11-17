@@ -30,6 +30,8 @@ export function UniversityList() {
               imageUrl = '/mbss%203.png';
             } else if (uni.id === 'pleven-medical-university') {
               imageUrl = '/mbss%204.png';
+            } else if (uni.id === 'trakia-university') {
+              imageUrl = '/mbss%205.png';
             }
             
             return (

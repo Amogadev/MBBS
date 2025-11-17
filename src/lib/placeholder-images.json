@@ -2,9 +2,9 @@
   "placeholderImages": [
     {
       "id": "hero",
-      "description": "A vibrant street in a Bulgarian city, showcasing its beautiful architecture.",
-      "imageUrl": "https://images.unsplash.com/photo-1574758359825-3a03a31dc5df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxCdWxnYXJpYSUyMGNpdHl8ZW58MHx8fHwxNzYzMzYyMDU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "Bulgaria city"
+      "description": "A modern, well-lit operating room, representing the medical field.",
+      "imageUrl": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtZWRpY2FsJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3NjM4NDg5ODh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "medical background"
     },
     {
       "id": "plovdiv-medical-university",

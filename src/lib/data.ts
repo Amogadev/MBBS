@@ -1,4 +1,4 @@
-import { GraduationCap, Briefcase, HeartPulse, ShieldCheck, Euro, Microscope, BookOpen, Users, Building, School, Info, Calculator, MessageSquare } from "lucide-react";
+import { GraduationCap, Briefcase, HeartPulse, ShieldCheck, Euro, Microscope, BookOpen, Users, Building, School, Info, Calculator, MessageSquare, Brain, Stethoscope, Scissors, Bone, Atom, Ear, TestTube } from "lucide-react";
 
 export const navLinks = [
   { href: "#why-bulgaria", label: "Why Bulgaria", icon: Info },
@@ -86,14 +86,14 @@ export const universities = [
 ];
 
 export const specializations = [
-  { name: "Psychiatry" },
-  { name: "Surgery" },
-  { name: "Internal Medicine" },
-  { name: "Radiology" },
-  { name: "Oncology" },
-  { name: "Orthopedics" },
-  { name: "Otorhinolaryngology" },
-  { name: "Nephrology" },
+  { name: "Psychiatry", icon: Brain },
+  { name: "Surgery", icon: Scissors },
+  { name: "Internal Medicine", icon: Stethoscope },
+  { name: "Radiology", icon: Atom },
+  { name: "Oncology", icon: HeartPulse },
+  { name: "Orthopedics", icon: Bone },
+  { name: "Otorhinolaryngology", icon: Ear },
+  { name: "Nephrology", icon: TestTube },
 ];
 
 export const jobOpportunities = [

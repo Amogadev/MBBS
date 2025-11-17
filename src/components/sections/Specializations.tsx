@@ -2,7 +2,6 @@
 
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from '@/components/ui/card';
 import { specializations, jobOpportunities } from '@/lib/data';
-import { Badge } from '@/components/ui/badge';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 
 export function Specializations() {
@@ -31,11 +30,12 @@ export function Specializations() {
                             </CardDescription>
                         </CardHeader>
                         <CardContent>
-                            <div className="flex flex-wrap gap-3">
+                             <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
                                 {specializations.map((spec) => (
-                                <Badge key={spec.name} variant="secondary" className="text-base px-4 py-2 rounded-lg">
-                                    {spec.name}
-                                </Badge>
+                                <div key={spec.name} className="flex flex-col items-center justify-center gap-2 rounded-lg border bg-card p-4 text-center shadow-sm transition-all hover:bg-accent/50 hover:shadow-md">
+                                    <spec.icon className="h-8 w-8 text-primary" />
+                                    <p className="font-semibold text-card-foreground">{spec.name}</p>
+                                </div>
                                 ))}
                             </div>
                         </CardContent>

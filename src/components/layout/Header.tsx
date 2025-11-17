@@ -15,7 +15,7 @@ export function Header() {
         <div className="flex items-center md:flex-1">
           <Link href="/" className="mr-6 flex items-center space-x-2">
             <School className="h-6 w-6 text-primary" />
-            <span className="font-bold font-headline sm:inline-block">
+            <span className="font-bold font-headline text-xl sm:inline-block">
               Bulgaria MBBS Guide
             </span>
           </Link>

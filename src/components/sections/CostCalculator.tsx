@@ -70,7 +70,7 @@ export function CostCalculator() {
             Estimate your total expenses for studying MBBS in Bulgaria. Adjust the sliders to match your budget and lifestyle for a personalized cost breakdown.
             </p>
         </div>
-        <div className="mx-auto mt-12 grid max-w-4xl gap-8 lg:grid-cols-2 lg:gap-12">
+        <div className="mx-auto mt-12 grid max-w-xl gap-8 lg:gap-12">
             <Card>
                 <CardHeader>
                     <CardTitle>Estimate Your Expenses</CardTitle>

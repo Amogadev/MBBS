@@ -11,6 +11,18 @@ export function Hero() {
     <section className="w-full">
       <div className="container mx-auto">
         <div className="grid grid-cols-1 gap-12 py-12 md:grid-cols-2 md:py-24">
+          <div className="relative h-64 w-full overflow-hidden rounded-2xl shadow-2xl md:h-auto">
+            {heroImage && (
+              <Image
+                src={heroImage.imageUrl}
+                alt={heroImage.description}
+                fill
+                className="object-cover"
+                priority
+                data-ai-hint={heroImage.imageHint}
+              />
+            )}
+          </div>
           <div className="flex flex-col justify-center text-center md:text-left">
             <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-6xl">
               Your Dream of Becoming a Doctor Starts Here
@@ -30,18 +42,6 @@ export function Hero() {
                 <Link href="#eligibility">Check Eligibility</Link>
               </Button>
             </div>
-          </div>
-          <div className="relative h-64 w-full overflow-hidden rounded-2xl shadow-2xl md:h-auto">
-            {heroImage && (
-              <Image
-                src={heroImage.imageUrl}
-                alt={heroImage.description}
-                fill
-                className="object-cover"
-                priority
-                data-ai-hint={heroImage.imageHint}
-              />
-            )}
           </div>
         </div>
       </div>

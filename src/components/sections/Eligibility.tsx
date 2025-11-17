@@ -50,7 +50,7 @@ export function Eligibility() {
   function onSubmit(values: z.infer<typeof formSchema>) {
     const reasons: string[] = [];
     
-    if (!values.schoolCompleted) {
+    if (values.schoolCompleted !== true) {
       reasons.push('Secondary/high school education must be completed.');
     }
     if (!values.subjects.biology || !values.subjects.chemistry) {
@@ -151,7 +151,7 @@ export function Eligibility() {
                   </form>
                 </Form>
 
-                {result && (
+                {result !== null && (
                   <div className={`mt-6 rounded-lg p-4 text-left ${result.eligible ? 'bg-green-100 dark:bg-green-900/20' : 'bg-red-100 dark:bg-red-900/20'}`}>
                     <div className="flex items-center">
                       {result.eligible ? <Check className="h-6 w-6 text-green-700" /> : <X className="h-6 w-6 text-red-700" />}
@@ -159,7 +159,7 @@ export function Eligibility() {
                         {result.eligible ? 'Congratulations! You are likely eligible.' : 'You may not be eligible.'}
                       </h3>
                     </div>
-                    {!result.eligible && (
+                    {result.reasons.length > 0 && (
                       <ul className="mt-2 list-disc pl-5 text-red-700 dark:text-red-400">
                         {result.reasons.map((reason, i) => <li key={i}>{reason}</li>)}
                       </ul>
